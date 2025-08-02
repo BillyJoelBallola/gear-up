@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Niconne&family=Special+Gothic+Expanded+One&display=swap");
+
+@theme {
+  --font-header: "Special Gothic Expanded One", sans-serif;
+  --font-header-cursive: "Niconne", cursive;
+  --font-body: "Inter", sans-serif;
+}
+
+.side-margin {
+  @apply mx-auto w-[92%] md:w-[82%] max-w-[1024px];
+}
+
+.header-bg {
+  @apply bg-[url("/header-img.jpg")] bg-cover bg-center bg-neutral-800 h-dvh w-full after:content-[''] after:absolute after:inset-0 after:bg-neutral-900/60 after:z-10 after:backdrop-blur-xs;
+}
