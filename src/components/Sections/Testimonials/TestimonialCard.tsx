@@ -14,9 +14,13 @@ function TestimonialCard() {
           provident quibusdam.
         </p>
       </div>
-      <div className="flex items-center gap-4">
-        <div className="rounded-full overflow-hidden">
-          <img src="https://picsum.photos/50/50" alt="user-img" />
+      <div className="flex items-center gap-2">
+        <div className="size-9 rounded-full overflow-hidden">
+          <img
+            className="size-full object-cover"
+            src="https://picsum.photos/50/50"
+            alt="user-img"
+          />
         </div>
         <div className="-space-y-2">
           <h4 className="font-semibold">Michael M. Brown</h4>
